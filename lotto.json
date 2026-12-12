@@ -19277,5 +19277,21 @@
     "firstWinamnt": 1681434985,
     "returnValue": "success",
     "totSellamnt": 26902959760
+  },
+  {
+    "bnusNo":23,
+    "drwNo": 1254,
+    "drwNoDate": "2026-12-12",
+    "drwtNo1": 24,
+    "drwtNo2": 33,
+    "drwtNo3": 36,
+    "drwtNo4": 39,
+    "drwtNo5": 41,
+    "drwtNo6": 43,
+    "firstAccumamnt": 0,
+    "firstPrzwnerCo": 0,
+    "firstWinamnt": 0,
+    "returnValue": "success",
+    "totSellamnt": 0
   }
 ]
